@@ -780,7 +780,7 @@ function initScrollReveal() {
 
 // ===== COUNTDOWN =====
 function startCountdown() {
-  const target = new Date('2026-05-10T08:00:00+08:00');
+  const target = new Date('2026-05-10T10:00:00+08:00');
   function update() {
     const diff = target - new Date();
     if (diff <= 0) {
@@ -794,7 +794,6 @@ function startCountdown() {
   }
   update(); setInterval(update, 1000);
 }
-
 // ===== MUSIC =====
 let playing = false;
 function tryPlayMusic() {
